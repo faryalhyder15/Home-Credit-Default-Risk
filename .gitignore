@@ -1,0 +1,19 @@
+# Raw and cleaned data are NOT committed (download from GCR - see README)
+data/
+processed/
+*.csv
+!reports/leaderboard.csv
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environments
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+__MACOSX/
