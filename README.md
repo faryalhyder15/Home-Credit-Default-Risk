@@ -1,4 +1,4 @@
-﻿# Home Credit Default Risk — Machine Learning and Binary Classification
+# Home Credit Default Risk — Machine Learning and Binary Classification
 
 A comprehensive machine learning project that analyzes applicant financial and demographic information to predict the likelihood of loan repayment difficulties using the Home Credit Default Risk dataset.
 
@@ -266,7 +266,6 @@ Home-Credit-Default-Risk/
 │
 ├── src/
 │   ├── __init__.py
-│   ├── cleaning.py
 │   ├── features.py
 │   └── pipeline.py
 │
