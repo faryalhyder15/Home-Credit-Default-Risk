@@ -1,6 +1,6 @@
-# Home Credit Default Risk — Machine Learning and Binary Classification
+# Home Credit Default Risk 
 
-A comprehensive machine learning project that analyzes applicant financial and demographic information to predict the likelihood of loan repayment difficulties using the Home Credit Default Risk dataset.
+A comprehensive data science project that analyzes applicant financial and demographic information to predict the likelihood of loan repayment difficulties using the Home Credit Default Risk dataset.
 
 The project implements an end-to-end machine learning workflow, including data cleaning, exploratory data analysis, feature engineering, classification model development, model evaluation, threshold optimization, and explainability.
 
@@ -36,8 +36,6 @@ The project emphasizes reliable preprocessing, prevention of data leakage, appro
 
 **Dataset:** Home Credit Default Risk
 
-**Source:** [Kaggle — Home Credit Default Risk Competition](https://www.kaggle.com/competitions/home-credit-default-risk/data)
-
 The primary datasets used in this project are:
 
 | Dataset | Rows | Columns |
@@ -57,8 +55,6 @@ The dataset contains information related to:
 - Housing and family circumstances.
 - External credit information.
 - Previous financial and application-related indicators.
-
-Raw and processed datasets are excluded from version control because of their size.
 
 ---
 
